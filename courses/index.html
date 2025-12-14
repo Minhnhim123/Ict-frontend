@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Courses | CodeAdventure</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+  <h2>CodeAdventure</h2>
+</header>
+
+<main class="courses">
+  <h1>Explore Courses</h1>
+
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search courses..." />
+    <i class="fa-solid fa-magnifying-glass"></i>
+  </div>
+
+  <div class="course-info">
+    <div class="course-hero">
+      <div class="course-hero-bg" id="heroBg"></div>
+      <div class="course-hero-text">
+        <h1 id="courseTitle"></h1>
+        <p id="courseDesc"></p>
+        <div class="course-meta">
+          <span>
+            <i class="fas fa-user-tie"></i>
+            <span id="courseAuthor"></span>
+          </span>
+        </div>
+        <button class="enroll-btn" id="enrollBtn">Enroll Now</button>
+      </div>
+    </div>
+    <div class="course-curriculum">
+      <h2>Curriculum</h2>
+      <div class="curriculum-container">
+        <div class="curriculum-sidebar" id="moduleList"></div>
+        <div class="curriculum-content" id="moduleContent"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="course-list" id="courseList"></div>
+</main>
+
+<div class="footer">
+  <div class="footer-end">
+    <div class="footer-end__left">
+      <h3>CodeAdventure</h3>
+      <div class="footer-end__left__icon">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-solid fa-inbox"></i>
+        <i class="fa-brands fa-youtube"></i>
+        <i class="fa-solid fa-camera"></i>
+      </div>
+    </div>
+
+    <table class="footer-end__table">
+      <thead>
+        <tr>
+          <th>All Courses</th>
+          <th>Programming Languages</th>
+          <th>Page Navigation</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Foundational Knowledge</td>
+          <td>Golang</td>
+          <td>Welcome</td>
+        </tr>
+        <tr>
+          <td>Basic Programming</td>
+          <td>Python</td>
+          <td>About Learning</td>
+        </tr>
+        <tr>
+          <td>Algorithms</td>
+          <td>JavaScript</td>
+          <td>Courses</td>
+        </tr>
+        <tr>
+          <td>Advanced Programming</td>
+          <td>Java</td>
+          <td>Learning Blog</td>
+        </tr>
+        <tr>
+          <td>Other Related Knowledge</td>
+          <td>C / C++</td>
+          <td>
+            <a href="/contact" class="footer-link">Contact Us</a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>

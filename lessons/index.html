@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lesson | CodeAdventure</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+  <h2>CodeAdventure</h2>
+</header>
+
+<main class="lesson">
+  <button onclick="goBack()">
+    <i class="fa-solid fa-arrow-left"></i> Back
+  </button>
+  <h1 id="title"></h1>
+  <p id="intro"></p>
+
+  <h3>Instructions</h3>
+  <ul id="instructions"></ul>
+
+  <h3>Example Solution</h3>
+  <pre><code id="solution"></code></pre>
+
+  <button id="nextBtn">Next lesson</button>
+</main>
+
+<script type="module" src="script.js"></script>
+
+<div class="footer">
+    <div class="footer-end">
+      <div class="footer-end__left">
+        <h3>CodeAdventure</h3>
+
+        <div class="footer-end__left__icon">
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-solid fa-inbox"></i>
+          <i class="fa-brands fa-youtube"></i>
+          <i class="fa-solid fa-camera"></i>
+        </div>
+      </div>
+
+      <table class="footer-end__table">
+        <thead>
+          <tr>
+            <th>All Courses</th>
+            <th>Programming Languages</th>
+            <th>Page Navigation</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Foundational Knowledge</td>
+            <td>Golang</td>
+            <td>Welcome</td>
+          </tr>
+          <tr>
+            <td>Basic Programming</td>
+            <td>Python</td>
+            <td>About Learning</td>
+          </tr>
+          <tr>
+            <td>Algorithms</td>
+            <td>JavaScript</td>
+            <td>Courses</td>
+          </tr>
+          <tr>
+            <td>Advanced Programming</td>
+            <td>Java</td>
+            <td>Learning Blog</td>
+          </tr>
+          <tr>
+            <td>Other Related Knowledge</td>
+            <td>C / C++</td>
+            <td>
+              <a href="/contact" class="footer-link">Contact Us</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+    </div>
+</div>
+</body>
+</html>

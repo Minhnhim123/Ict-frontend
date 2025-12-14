@@ -1,0 +1,235 @@
+/* =========================
+   RESET & BASE
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+  background: #f1f5f9;
+  color: #0f172a;
+  line-height: 1.6;
+}
+
+/* =========================
+   HEADER
+========================= */
+.header {
+  background: #ffffff;
+  padding: 16px 18%;
+  border-bottom: 1px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header h2 {
+  font-size: 22px;
+  font-weight: 800;
+  color: #2563eb;
+}
+
+/* =========================
+   LESSON MAIN
+========================= */
+.lesson {
+  max-width: 900px;
+  margin: 40px auto 80px;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* BACK BUTTON */
+.lesson > button {
+  align-self: flex-start;
+  background: none;
+  border: 1px solid #cbd5f5;
+  color: #2563eb;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.lesson > button:hover {
+  background: #eff6ff;
+}
+
+/* TITLE */
+.lesson h1 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #1e293b;
+}
+
+.lesson p {
+  font-size: 16px;
+  color: #475569;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+.lesson h3 {
+  font-size: 20px;
+  margin-top: 10px;
+  color: #1e293b;
+}
+
+/* INSTRUCTIONS */
+#instructions {
+  list-style: none;
+  padding-left: 0;
+  background: #f8fafc;
+  border-radius: 10px;
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+}
+
+#instructions li {
+  padding: 10px 0;
+  border-bottom: 1px solid #e5e7eb;
+  color: #334155;
+}
+
+#instructions li:last-child {
+  border-bottom: none;
+}
+
+/* SOLUTION */
+pre {
+  background: #f8fafc;
+  color: #0f172a;
+  padding: 20px;
+  border-radius: 12px;
+  overflow-x: auto;
+  border: 1px solid #e5e7eb;
+}
+
+code {
+  font-family: "Fira Code", monospace;
+  font-size: 14px;
+  color: #2563eb;
+}
+
+/* NEXT BUTTON */
+#nextBtn {
+  align-self: flex-end;
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+#nextBtn:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   FOOTER (LIGHT)
+========================= */
+.footer {
+  background: #f8fafc;
+  border-top: 1px solid #e5e7eb;
+}
+
+.footer-end {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 18%;
+  gap: 60px;
+}
+
+.footer-end__left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+.footer-end__left h3 {
+  font-size: 24px;
+  font-weight: 800;
+  color: #1e293b;
+}
+
+.footer-end__left__icon {
+  display: flex;
+  gap: 22px;
+  font-size: 26px;
+}
+
+.footer-end__left__icon i {
+  cursor: pointer;
+  color: #64748b;
+  transition: color 0.25s, transform 0.2s;
+}
+
+.footer-end__left__icon i:hover {
+  color: #2563eb;
+  transform: translateY(-3px);
+}
+
+/* TABLE */
+.footer-end__table {
+  border-collapse: separate;
+  border-spacing: 50px 14px;
+}
+
+.footer-end__table th {
+  text-align: left;
+  font-size: 15px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.footer-end__table td {
+  font-size: 14px;
+  color: #475569;
+}
+
+.footer-link {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+  .lesson {
+    margin: 20px;
+    padding: 30px;
+  }
+
+  .footer-end {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-end__table th,
+  .footer-end__table td {
+    text-align: center;
+  }
+}

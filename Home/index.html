@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Home | CodeAdventure</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="header">
+  <h2>CodeAdventure</h2>
+</header>
+
+<nav class="navbar">
+  <ul class="nav-left">
+    <li class="active">Learning</li>
+    <li>Practice</li>
+    <li>Competition</li>
+    <li>Challenges</li>
+    <li>Events</li>
+    <li>Leaderboard</li>
+    <li>Contributors</li>
+    <li>Share</li>
+    <li>Gallery</li>
+  </ul>
+
+  <div class="nav-right">
+    <button class="login" id="loginBtn">Sign in</button>
+    <button class="register" id="registerBtn">Sign up</button>
+  </div>
+</nav>
+
+<!-- COURSE SECTION -->
+<section class="courses-section">
+  <h1>Featured Courses</h1>
+  <div class="course-list" id="courseList"></div>
+</section>
+
+<!-- AUTH POPUP -->
+<div class="auth-overlay" id="authOverlay">
+  <div class="auth-modal">
+
+    <span class="close" id="closeAuth">&times;</span>
+
+    <!-- SIGN IN -->
+    <div class="auth-form active" id="signInForm">
+      <h2>Sign In</h2>
+      <input type="email" placeholder="Email">
+      <input type="password" placeholder="Password">
+      <button>Login</button>
+      <p class="switch">
+        Don’t have an account?
+        <a id="toSignUp">Sign Up</a>
+      </p>
+    </div>
+
+    <!-- SIGN UP -->
+    <div class="auth-form" id="signUpForm">
+      <h2>Sign Up</h2>
+      <input type="text" placeholder="Full Name">
+      <input type="email" placeholder="Email">
+      <input type="password" placeholder="Password">
+      <button>Create Account</button>
+      <p class="switch">
+        Already have an account?
+        <a id="toSignIn">Sign In</a>
+      </p>
+    </div>
+
+  </div>
+</div>
+
+<script type="module" src="script.js"></script>
+
+<div class="footer">
+  <div class="footer-end">
+    <div class="footer-end__left">
+      <h3>CodeAdventure</h3>
+      <div class="footer-end__left__icon">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-solid fa-inbox"></i>
+        <i class="fa-brands fa-youtube"></i>
+        <i class="fa-solid fa-camera"></i>
+      </div>
+    </div>
+
+    <table class="footer-end__table">
+      <thead>
+        <tr>
+          <th>All Courses</th>
+          <th>Programming Languages</th>
+          <th>Page Navigation</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Foundational Knowledge</td>
+          <td>Golang</td>
+          <td>Welcome</td>
+        </tr>
+        <tr>
+          <td>Basic Programming</td>
+          <td>Python</td>
+          <td>About Learning</td>
+        </tr>
+        <tr>
+          <td>Algorithms</td>
+          <td>JavaScript</td>
+          <td>Courses</td>
+        </tr>
+        <tr>
+          <td>Advanced Programming</td>
+          <td>Java</td>
+          <td>Learning Blog</td>
+        </tr>
+        <tr>
+          <td>Other Related Knowledge</td>
+          <td>C / C++</td>
+          <td>
+            <a href="/contact" class="footer-link">Contact Us</a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+</body>
+</html>
